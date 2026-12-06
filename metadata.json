@@ -1,0 +1,8 @@
+{
+  "name": "Bright Smile Dental Clinic",
+  "description": "Clean, calm dental clinic concept website for Bright Smile Dental Clinic in Janakpuri, New Delhi, featuring treatments, clinic gallery, fictional patient stories, FAQs, and WhatsApp appointment requests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
