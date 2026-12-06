@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: './',
     define: {
       __APP_BUILD_TIME__: JSON.stringify(new Date().toISOString()),
     },

@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 
 // Flip to false before delivering a client site to completely disable the debug panel,
 // console/window listeners, and error-panel UI.
-export const SHOW_DEBUG = true;
+export const SHOW_DEBUG = false;
 
 declare const __APP_BUILD_TIME__: string | undefined;
 
